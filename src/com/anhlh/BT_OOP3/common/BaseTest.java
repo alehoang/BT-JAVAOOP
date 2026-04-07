@@ -1,22 +1,23 @@
 package com.anhlh.BT_OOP3.common;
 
 public class BaseTest {
-    Constants constants = new Constants();
+    //Constants constants = new Constants();
 
     protected void createDriver() {
         // Set
-        constants.setBrowser("chromium");
-        constants.setReport(false);
-        constants.setHeadless(false);
+        //Constants constants;
+        Constants.setBrowser("chromium");
+        Constants.setReport(false);
+        Constants.setHeadless(false);
 
         // Get
-        System.out.println("Open browser: " + constants.getBrowser());
-        System.out.println("Report: " + constants.isReport());
-        System.out.println("Headless: " + constants.isHeadless());
+        System.out.println("Open browser: " + Constants.getBrowser());
+        System.out.println("Report: " + Constants.isReport());
+        System.out.println("Headless: " + Constants.isHeadless());
     }
 
     protected void closeDriver() {
-        String browser = constants.getBrowser();
+        String browser = Constants.getBrowser();
         System.out.println("Closed browser: " + browser);
     }
 }

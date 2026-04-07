@@ -4,7 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2b4eb5d1-647b-4c03-9044-d1fb304d3280" name="Changes" comment="" />
+    <list default="true" id="2b4eb5d1-647b-4c03-9044-d1fb304d3280" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/BT-JavaOOP/com/anhlh/BT_OOP2/DeBaiOOP2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/BT-JavaOOP/com/anhlh/BT_OOP2/person/Information.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/BT-JavaOOP/com/anhlh/BT_OOP2/person/Information.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/BT-JavaOOP/com/anhlh/BT_OOP3/DeBai.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/anhlh/BT_OOP3/common/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/anhlh/BT_OOP3/common/BaseTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/anhlh/BT_OOP3/common/Constants.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/anhlh/BT_OOP3/common/Constants.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/anhlh/BT_OOP3/testcases/TestCases.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/anhlh/BT_OOP3/testcases/TestCases.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,28 +36,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.BaseTest.executor": "Run",
-    "Application.Company.executor": "Run",
-    "Application.Constants.executor": "Run",
-    "Application.Information.executor": "Run",
-    "Application.SinhVien.executor": "Run",
-    "Application.TestCases.executor": "Run",
-    "Application.ThongTin.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/Selenium-training/BT-Java/BT-JavaOOP",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "terminal"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.BaseTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Company.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Constants.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Information.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SinhVien.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestCases.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ThongTin.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Selenium-training/BT-Java/BT-JavaOOP&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;
   }
-}]]></component>
-  <component name="RunManager" selected="Application.Information">
+}</component>
+  <component name="RunManager" selected="Application.TestCases">
     <configuration name="Company" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.anhlh.BT_OOP2.company.Company" />
       <module name="BT-JavaOOP" />
@@ -117,10 +125,10 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TestCases" />
         <item itemvalue="Application.Information" />
         <item itemvalue="Application.Company" />
         <item itemvalue="Application.ThongTin" />
-        <item itemvalue="Application.TestCases" />
         <item itemvalue="Application.Constants" />
       </list>
     </recent_temporary>
